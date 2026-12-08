@@ -1,0 +1,36 @@
+{
+  "ritrovi": [
+    {
+      "id": "mirti",
+      "nome": "Piazza dei Mirti",
+      "indirizzo": "Piazza dei Mirti, Roma",
+      "descrizione": "Ritrovo in superficie, vicino a un ingresso della metro Mirti.",
+      "latitudine": 41.8811,
+      "longitudine": 12.5666
+    },
+    {
+      "id": "gardenie",
+      "nome": "Piazzale delle Gardenie",
+      "indirizzo": "Piazzale delle Gardenie, Roma",
+      "descrizione": "Ritrovo sul piazzale, vicino a un ingresso della metro Gardenie.",
+      "latitudine": 41.88637,
+      "longitudine": 12.56211
+    },
+    {
+      "id": "primule",
+      "nome": "Piazza delle Primule",
+      "indirizzo": "Piazza delle Primule, Roma",
+      "descrizione": "Ritrovo sul lato della piazza verso via dei Castani.",
+      "latitudine": 41.88129,
+      "longitudine": 12.56226
+    },
+    {
+      "id": "parco-centocelle",
+      "nome": "Parco di Centocelle · Metro C",
+      "indirizzo": "Via Casilina angolo viale Palmiro Togliatti, Roma",
+      "descrizione": "Ritrovo in superficie davanti a un ingresso della stazione.",
+      "latitudine": 41.874619,
+      "longitudine": 12.56803
+    }
+  ]
+}

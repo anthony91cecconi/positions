@@ -1,0 +1,79 @@
+{
+  "utenti": [
+    {
+      "id": "andrea-lero",
+      "nome": "Andrea Lero",
+      "ritrovo": "mirti"
+    },
+    {
+      "id": "alessia-lero",
+      "nome": "Alessia Lero",
+      "ritrovo": "mirti"
+    },
+    {
+      "id": "marco-pileri",
+      "nome": "Marco Pileri",
+      "ritrovo": "gardenie"
+    },
+    {
+      "id": "simona-pileri",
+      "nome": "Simona Pileri",
+      "ritrovo": "gardenie"
+    },
+    {
+      "id": "giovanni-palombo",
+      "nome": "Giovanni Palombo",
+      "ritrovo": "mirti"
+    },
+    {
+      "id": "alessandra-berardelli",
+      "nome": "Alessandra Berardelli",
+      "ritrovo": "mirti"
+    },
+    {
+      "id": "anna-ianniello",
+      "nome": "Anna Ianniello",
+      "ritrovo": "gardenie"
+    },
+    {
+      "id": "annamaria-lanuti",
+      "nome": "Annamaria Lanuti",
+      "ritrovo": "gardenie"
+    },
+    {
+      "id": "carmela-sallusti",
+      "nome": "Carmela Sallusti",
+      "ritrovo": "primule"
+    },
+    {
+      "id": "elvira-cicchetti",
+      "nome": "Elvira Cicchetti",
+      "ritrovo": "primule"
+    },
+    {
+      "id": "gino-michelangeli",
+      "nome": "Gino Michelangeli",
+      "ritrovo": "primule"
+    },
+    {
+      "id": "orfea-michelangeli",
+      "nome": "Orfea Michelangeli",
+      "ritrovo": "primule"
+    },
+    {
+      "id": "luciana-iona",
+      "nome": "Luciana Iona",
+      "ritrovo": "parco-centocelle"
+    },
+    {
+      "id": "pina-meloni",
+      "nome": "Pina Meloni",
+      "ritrovo": "parco-centocelle"
+    },
+    {
+      "id": "demo",
+      "nome": "Profilo demo",
+      "ritrovo": "parco-centocelle"
+    }
+  ]
+}
